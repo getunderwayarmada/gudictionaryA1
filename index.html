@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Underway - Mini dictionary A1</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Get Underway - Mini Dictionary A1</h1>
+        <p class="subtitle">Colombian Navy English Learning Tool</p>
+    </header>
+    
+    <div class="container">
+        <div class="word-list-container">
+            <!-- Word list will be populated by JavaScript -->
+        </div>
+        
+        <!-- Desktop Word Details (shown on larger screens) -->
+        <div class="word-details-container">
+            <div class="details-header">
+                <div class="anchor-icon">⚓</div>
+                <h2 class="details-title">Word Details</h2>
+            </div>
+            
+            <div id="wordDetails">
+                <div class="placeholder">
+                    <div class="placeholder-icon">⛵</div>
+                    <p class="placeholder-text">Click on a word to see its translation and definition</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Modal (shown on smaller screens) -->
+    <div class="modal-overlay" id="mobileModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Word Details</h3>
+                <button class="modal-close" id="modalClose">&times;</button>
+            </div>
+            <div class="modal-body" id="mobileWordDetails">
+                <div class="placeholder">
+                    <div class="placeholder-icon">⛵</div>
+                    <p class="placeholder-text">Click on a word to see its translation and definition</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
